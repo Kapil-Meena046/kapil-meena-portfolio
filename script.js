@@ -1,25 +1,3 @@
-/* =====================================================
-   SCRIPT.JS
-   1) PUT YOUR REAL VIDEO LINKS IN THE TWO LISTS BELOW
-   ===================================================== */
-
-/* url can be: a YouTube link, a Google Drive share link,
-   an .mp4 file (e.g. "assets/my-video.mp4"), or any other link.
-   thumb = a picture shown on the card (put it in the assets folder). */
-var VIDEO_EDITING = [
-  { title: "Video 1 title", tag: "Instagram Reel",  url: "", thumb: "assets/p1.jpg" },
-  { title: "Video 2 title", tag: "YouTube edit",    url: "", thumb: "assets/p2.jpg" },
-  { title: "Video 3 title", tag: "Short film",      url: "", thumb: "assets/p4.jpg" }
-];
-
-var VIDEOGRAPHY = [
-  { title: "Video 4 title", tag: "Cinematic travel", url: "", thumb: "assets/p3.jpg" }
-];
-
-var ANIMATION = [
-  /* Add animation projects here using the same fields as the lists above. */
-];
-
 /* words that type out under "Portfolio" on the home screen */
 var TYPED_WORDS = ["Cuts that keep people watching.", "Colour that sets the mood.", "Stories worth sharing."];
 
@@ -405,32 +383,6 @@ if (contactSection && "IntersectionObserver" in window) {
   }, { threshold: .35 });
   contactTypingObserver.observe(contactSection);
 } else startContactTyping();
-
-/* ----- build the video cards ----- */
-function makeCards(listId, list) {
-  var grid = document.getElementById(listId);
-  list.forEach(function (v) {
-    var b = document.createElement("button");
-    b.type = "button";
-    b.className = "card reveal";
-    b.innerHTML =
-      '<div class="frame"><img alt=""><span class="play"><i>▶</i></span>' +
-      (v.url ? "" : '<span class="soon">Real video coming soon</span>') +
-      '</div><div class="meta"><b></b><span></span></div>';
-    b.querySelector("img").src = v.thumb;
-    b.querySelector("b").textContent = v.title;
-    b.querySelector(".meta span").textContent = v.tag;
-    b.addEventListener("click", function () { openVideo(v); });
-    grid.appendChild(b);
-  });
-  var m = document.createElement("div");
-  m.className = "more reveal";
-  m.textContent = "More work coming soon";
-  grid.appendChild(m);
-}
-makeCards("grid-editing", VIDEO_EDITING);
-makeCards("grid-videography", VIDEOGRAPHY);
-makeCards("grid-animation", ANIMATION);
 
 /* ----- work category carousel ----- */
 var workModal = document.getElementById("work-modal");

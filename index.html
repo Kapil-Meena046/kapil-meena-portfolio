@@ -29,9 +29,8 @@
   <a class="logo" href="#top">Kapil Meena</a>
   <div class="links">
     <a href="#about">About</a>
-    <a href="#editing">Video Editing</a>
-    <a href="#videography">Videography</a>
-        <a href="#animation">Animation</a>
+    <a href="#my-work">My Work</a>
+    <a href="#experience">Experience</a>
     <a href="#contact">Contact</a>
   </div>
 </nav>
@@ -60,21 +59,16 @@
     <h2 id="work-title">Explore my work</h2>
     <p class="work-hint">Scroll or drag sideways to explore</p>
     <div class="work-carousel" id="work-carousel" tabindex="0" aria-label="Work categories; scroll horizontally">
-      <article class="work-panel editing-panel">
-        <span class="panel-number">01 / 03</span><span class="panel-icon" aria-hidden="true">✂</span>
-        <h3>Video Editing</h3><p>Reels, YouTube edits, and short films.</p>
-        <a class="btn panel-link" href="#editing">Explore editing</a>
-      </article>
       <article class="work-panel video-panel">
-        <span class="panel-number">02 / 03</span><span class="panel-icon" aria-hidden="true">◉</span>
-        <p class="panel-eyebrow">ON LOCATION · IN MOTION</p>
-        <h3>Videography</h3><p>Travel films and real moments, shaped into stories worth revisiting.</p>
-        <a class="btn panel-link" href="#videography">Explore videography</a>
+        <span class="panel-number">01 / 02</span><span class="panel-icon" aria-hidden="true">⌘</span>
+        <p class="panel-eyebrow">DESIGN · DEVELOPMENT</p>
+        <h3>My Work</h3><p>Website previews, selected client designs, and tutorials coming soon.</p>
+        <a class="btn panel-link" href="#my-work">Explore my work</a>
       </article>
-      <article class="work-panel animation-panel">
-        <span class="panel-number">03 / 03</span><span class="panel-icon" aria-hidden="true">✳</span>
-        <h3>Animation</h3><p>Motion graphics and animation projects.</p>
-        <a class="btn panel-link" href="#animation">Explore animation</a>
+      <article class="work-panel experience-panel">
+        <span class="panel-number">02 / 02</span><span class="panel-icon" aria-hidden="true">✳</span>
+        <h3>Experience</h3><p>Robotics instruction, video editing, and invitation design for clients.</p>
+        <a class="btn panel-link" href="#experience">Explore experience</a>
       </article>
     </div>
     <div class="carousel-controls">
@@ -131,24 +125,58 @@
   </div>
 </section>
 
-<!-- ========== WORK (cards are made by script.js from the list at the top of that file) ========== -->
-<section class="section alt" id="editing">
-  <h2 class="reveal">Video Editing</h2>
-  <p class="sub reveal">Tap a video to play it.</p>
-  <div class="grid" id="grid-editing"></div>
+<!-- ========== MY WORK ========== -->
+<section class="section showcase-section" id="my-work">
+  <p class="section-eyebrow reveal">01 / PROJECT SHOWCASE</p>
+  <h2 class="reveal">My Work</h2>
+  <div class="showcase-heading reveal">
+    <div><span class="project-index">PROJECT 01</span><h3>Website Design &amp; Development</h3></div>
+    <p>Minimal, thoughtful websites brought to life in motion. Preview each project here without leaving the page.</p>
+  </div>
+  <div class="website-grid">
+    <article class="website-card reveal">
+      <div class="website-preview"><video autoplay muted loop playsinline preload="metadata" aria-label="Demo clip of Anime website"><source src="Web-side-design/Anime.mp4" type="video/mp4"></video><span class="preview-label">DEMO CLIP</span></div>
+      <div class="website-meta"><span>01</span><h4>Anime</h4><span>Website design</span></div>
+    </article>
+    <article class="website-card reveal">
+      <div class="website-preview"><video autoplay muted loop playsinline preload="metadata" aria-label="Demo clip of Sunny website"><source src="Web-side-design/Sunny.mp4" type="video/mp4"></video><span class="preview-label">DEMO CLIP</span></div>
+      <div class="website-meta"><span>02</span><h4>Sunny</h4><span>Website design</span></div>
+    </article>
+    <article class="website-card reveal">
+      <div class="website-preview"><video autoplay muted loop playsinline preload="metadata" aria-label="Demo clip of Verba website"><source src="Web-side-design/Verba.mp4" type="video/mp4"></video><span class="preview-label">DEMO CLIP</span></div>
+      <div class="website-meta"><span>03</span><h4>Verba</h4><span>Website design</span></div>
+    </article>
+    <article class="website-card reveal">
+      <div class="website-preview"><video autoplay muted loop playsinline preload="metadata" aria-label="Demo clip of wedding website"><source src="Web-side-design/wedding.mp4" type="video/mp4"></video><span class="preview-label">DEMO CLIP</span></div>
+      <div class="website-meta"><span>04</span><h4>Wedding</h4><span>Website design</span></div>
+    </article>
+  </div>
+  <article class="tutorial-card reveal">
+    <div class="tutorial-copy"><span class="project-index">PROJECT 02 · <span class="coming-soon">COMING SOON</span></span><h3>Tutorial Videos</h3><p>Step-by-step videos on the creative tools and techniques I use. New tutorials will appear here soon.</p></div>
+    <div class="tutorial-preview" aria-label="Tutorial video previews coming soon"><span class="tutorial-play" aria-hidden="true">▶</span><span>VIDEO PREVIEWS<br>COMING SOON</span></div>
+  </article>
 </section>
 
-<section class="section" id="videography">
-  <h2 class="reveal">Video Graphy</h2>
-  <p class="sub reveal">Shot on location, including work for Mission Literacy.</p>
-  <div class="grid" id="grid-videography"></div>
-</section>
-
-<!-- ========== ANIMATION ========== -->
-<section class="section alt" id="animation">
-  <h2 class="reveal">Animation</h2>
-  <p class="sub reveal">Animation work and motion graphics.</p>
-  <div class="grid" id="grid-animation"></div>
+<!-- ========== PROFESSIONAL & CLIENT EXPERIENCE ========== -->
+<section class="section alt experience-section" id="experience">
+  <p class="section-eyebrow reveal">02 / PROFESSIONAL &amp; CLIENT WORK</p>
+  <h2 class="reveal">My Experience</h2>
+  <article class="experience-block invitation-block reveal">
+    <div class="experience-intro"><span class="project-index">CLIENT WORK · DESIGN</span><h3>Wedding Invitation Designer</h3><p>I create customized wedding invitation designs, combining traditional aesthetics with modern layouts and thoughtful colour combinations. Here are a few selected designs from my client projects.</p><span class="gallery-note">A selection of 3 — with more designs completed</span></div>
+    <div class="invitation-gallery">
+      <figure><img src="Design-Invitation/Premium Rajasthani wedding invitation.png" alt="Premium Rajasthani wedding invitation design"><figcaption>Premium Rajasthani</figcaption></figure>
+      <figure><img src="Design-Invitation/Rajasthani royal wedding invitation.png" alt="Rajasthani royal wedding invitation design"><figcaption>Rajasthani Royal</figcaption></figure>
+      <figure><img src="Design-Invitation/राजस्थानी मायरा विवाह निमंत्रण.png" alt="Traditional Rajasthani Mayra wedding invitation design"><figcaption>Mayra Invitation</figcaption></figure>
+    </div>
+  </article>
+  <article class="experience-block brightchamps-block reveal">
+    <div class="experience-title"><span class="project-index">BRIGHTCHAMPS · ROBOTICS &amp; MEDIA</span><h3>Robotics Instructor &amp; Video Editor</h3><p>Making technology easier to understand through practical, engaging lessons and clear educational videos.</p></div>
+    <div class="role-grid">
+      <div class="role-card"><span class="role-number">01</span><h4>Robotics Instructor</h4><ul><li>Taught robotics and coding through interactive learning sessions.</li><li>Explained concepts with practical, hands-on projects.</li><li>Worked with Arduino, micro, PictoBlox, and Tinkercad.</li></ul></div>
+      <div class="role-card"><span class="role-number">02</span><h4>Video Editor</h4><ul><li>Edited educational and instructional videos.</li><li>Refined learning content with clear pacing and engaging visuals.</li></ul></div>
+    </div>
+    <div class="media-placeholder"><span aria-hidden="true">＋</span><div><b>Media &amp; video demonstrations</b><small>Space reserved for relevant lessons and editing work</small></div><span class="coming-soon">COMING SOON</span></div>
+  </article>
 </section>
 
 <!-- ========== CONTACT ========== -->
