@@ -217,6 +217,13 @@ function drawRunnerCharacter(ctx, timestamp) {
   pixel(ctx, x + (1+swing)*u, y + 11*u, 2*u, 2*u, "#b79a7e");
   pixel(ctx, x + (11-swing)*u, y + 9*u, 2*u, 3*u, "#2c2622");
   pixel(ctx, x + (13-swing)*u, y + 11*u, 2*u, 2*u, "#b79a7e");
+  /* A tiny red apple, Ryuk's favorite, held at the runner's side. */
+  pixel(ctx, x + 12*u, y + 9*u, 1*u, 1.5*u, "#80603a");
+  pixel(ctx, x + 11*u, y + 10*u, 4*u, 1*u, "#d9363e");
+  pixel(ctx, x + 10*u, y + 11*u, 5*u, 2*u, "#c52f36");
+  pixel(ctx, x + 11*u, y + 13*u, 4*u, 1*u, "#9f252c");
+  pixel(ctx, x + 11*u, y + 11*u, 1*u, 1*u, "#f17a62");
+  pixel(ctx, x + 13*u, y + 9*u, 2*u, 1*u, "#a8b65a");
   ctx.restore();
 }
 function drawRunner(timestamp) {
@@ -467,6 +474,32 @@ document.addEventListener("keydown", function (e) {
     if (!workModal.hidden) closeWork();
     closeVideo();
   }
+});
+
+/* ----- enlarge website demos after a deliberate hover ----- */
+document.querySelectorAll(".website-card").forEach(function (card) {
+  var preview = card.querySelector(".website-preview");
+  var hoverDelay;
+  var enlarged = false;
+
+  function enlargePreview() {
+    if (enlarged) return;
+    enlarged = true;
+    card.classList.add("is-preview-large");
+    window.setTimeout(function () {
+      card.classList.remove("is-preview-large");
+      enlarged = false;
+    }, 6000);
+  }
+
+  preview.addEventListener("pointerenter", function (event) {
+    if (event.pointerType === "touch" || enlarged) return;
+    hoverDelay = window.setTimeout(enlargePreview, 2500);
+  });
+  preview.addEventListener("pointerleave", function () {
+    window.clearTimeout(hoverDelay);
+  });
+  preview.addEventListener("click", enlargePreview);
 });
 
 /* ----- reversible scroll-driven portfolio transitions ----- */
